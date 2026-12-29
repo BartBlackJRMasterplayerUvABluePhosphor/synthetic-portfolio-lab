@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/images/bart-black-logo.png" alt="Bart Black" width="650">
+</p>
+
 # Synthetic Portfolio Lab
 
 An interactive laboratory for studying diversification,
