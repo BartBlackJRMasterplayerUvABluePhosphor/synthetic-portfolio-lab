@@ -6,7 +6,7 @@
 
 ## Model 1
 
-### Stock characteristics — `src/assets.py`
+### Stock characteristics — `src/assets.py` [Generate stocks](src/assets.py#L7)
 
 **N = 500 stocks**
 
@@ -33,7 +33,7 @@ $$
 - $q_i$: fraction of variance allocated to shared market risk.
 - Characteristics drawn independently and held fixed over time.
 
-### Daily returns — `src/simulation.py`
+### Daily returns — `src/simulation.py` [Daily returns](#daily-returns)
 
 **T = 1,260 trading days ≈ 5 years**
 
