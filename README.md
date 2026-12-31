@@ -39,7 +39,7 @@ $$
 Daily variance is the square of daily volatility:
 
 $$
-\operatorname{Var}(r_{i,t}) = \sigma_i^2
+\mathrm{Var}(r_{i,t}) = \sigma_i^2
 $$
 
 | Parameter | Meaning | Default |
@@ -74,7 +74,7 @@ Therefore, conditional on the assigned characteristics:
 $$
 \mathbb{E}[r_{i,t}] = \mu_i,
 \qquad
-\operatorname{Var}(r_{i,t}) = \sigma_i^2
+\mathrm{Var}(r_{i,t}) = \sigma_i^2
 $$
 
 For two different stocks:
